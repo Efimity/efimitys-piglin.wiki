@@ -26,7 +26,7 @@ Piglins are neutral toward you but Brutes will still attack on sight
 
 ## Hoarder(Starting Form)
 
-### Midas' Touch:
+### Midas' Touch
 Unbreaking enchant makes you mine faster +33% faster per level, for weapons it gives you attack speed, +5% per level
 
 ### Golden Motivation
